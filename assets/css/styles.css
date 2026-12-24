@@ -206,6 +206,7 @@ button {
 
 .profile-photo {
     width: 190px;
+    height: auto;
     aspect-ratio: 1;
     object-fit: cover;
     border: 1px solid var(--line);
@@ -266,6 +267,7 @@ button {
     margin-bottom: 10px
 }
 
+.section-lead .section-title,
 .section-lead p {
     color: var(--muted);
     margin: 0
@@ -346,6 +348,7 @@ button {
     margin: 0 0 6px
 }
 
+.row h2,
 .row h3 {
     font-size: 16px;
     line-height: 1.35;
@@ -396,6 +399,7 @@ button {
     color: var(--accent)
 }
 
+.area h2,
 .area h3 {
     font-size: 16px;
     margin: 20px 0 6px
@@ -423,6 +427,7 @@ button {
     height: 116px
 }
 
+.publication h2,
 .publication h3 {
     color: var(--text)
 }
@@ -451,6 +456,7 @@ button {
     color: var(--muted)
 }
 
+.writing-row h2,
 .writing-row h3 {
     font-size: 17px;
     color: var(--accent);
@@ -602,12 +608,12 @@ footer {
     display: none
 }
 
-.reveal {
+.motion-ready .reveal {
     opacity: 0;
     transform: translateY(8px)
 }
 
-.reveal.visible {
+.motion-ready .reveal.visible {
     opacity: 1;
     transform: none;
     transition: opacity .4s ease, transform .4s ease
@@ -864,3 +870,11 @@ footer {
         min-width: 88px
     }
 }
+
+
+/* Existing runtime styles, available before JavaScript executes. */
+body.leaving{opacity:0;transform:translateY(-4px);transition:opacity .12s ease,transform .12s ease}.social-links .social-icon{display:inline-flex;align-items:center;justify-content:center}.social-links .social-icon svg{display:block;width:16px;height:16px}footer{display:flex;align-items:center;justify-content:space-between;gap:24px}.footer-owner{white-space:nowrap}.footer-credit{margin-left:auto;text-align:right}.footer-credit a{color:var(--accent);background:linear-gradient(var(--accent),var(--accent)) 0 100%/0 1px no-repeat;transition:color .2s,background-size .25s}.footer-credit a:hover,.footer-credit a:focus-visible{color:var(--accent-soft);background-size:100% 1px}.areas.area-count-2{grid-template-columns:repeat(2,minmax(0,1fr))}@media(max-width:560px){.areas.area-count-2{grid-template-columns:1fr}footer{align-items:flex-start;flex-direction:column;gap:6px}.footer-credit{margin-left:0;max-width:none;text-align:left}}
+
+#publications, #speaker-profiling-publication, #qwen-inference, #modular-ml-framework { scroll-margin-top: 84px; }
+.news-item .inline-context-link { color: inherit; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } .motion-ready .reveal, .motion-ready .reveal.visible, body.leaving { opacity: 1; transform: none; transition: none; } }
